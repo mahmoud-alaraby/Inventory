@@ -30,7 +30,7 @@
           ></i>
           {{ statPercent }}%
         </span>
-        <span class="whitespace-nowrap">{{ statDescripiron }}</span>
+        <span class="whitespace-nowrap">{{ statDescription }}</span>
       </p>
     </div>
   </div>
@@ -64,9 +64,9 @@ export default {
       type: String,
       default: "text-emerald-500",
     },
-    statDescripiron: {
-      type: String,
-      default: "Since last month",
+    statDescription: {
+        type: String,
+        default: "Since last month",
     },
     statIconName: {
       type: String,

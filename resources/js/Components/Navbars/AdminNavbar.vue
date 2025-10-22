@@ -21,7 +21,7 @@
                     </span>
                     <input
                         type="text"
-                        placeholder="Search product..."
+                        :placeholder="$t('general.search_product')"
                         v-model="form.keyword"
                         class="border-0 px-3 py-3 placeholder-blueGray-300 text-blueGray-600 relative bg-white rounded text-sm shadow outline-none focus:outline-none focus:ring w-full pl-10"
                     />
@@ -29,7 +29,12 @@
             </form>
             <!-- User -->
             <ul class="flex-col md:flex-row list-none items-center hidden md:flex">
-                <UserDropdown/>
+                <li class="inline-block relative">
+                    <LanguageSwitcher/>
+                </li>
+                <li class="inline-block relative">
+                    <UserDropdown/>
+                </li>
             </ul>
         </div>
     </nav>
@@ -38,6 +43,7 @@
 
 <script setup>
 import UserDropdown from "@/Components/Dropdowns/UserDropdown.vue";
+import LanguageSwitcher from "@/Components/LanguageSwitcher.vue";
 import {useForm} from "@inertiajs/vue3";
 import {showToast} from "@/Utils/Helper.js";
 

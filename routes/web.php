@@ -16,6 +16,7 @@ use App\Http\Controllers\SupplierController;
 use App\Http\Controllers\TransactionController;
 use App\Http\Controllers\UnitTypeController;
 use App\Http\Controllers\UserController;
+use App\Http\Controllers\LanguageController;
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
 
@@ -80,6 +81,9 @@ Route::middleware('auth')->group(function () {
 
     // Settings
     Route::put('settings', [SettingController::class, 'update'])->name('settings.update');
+
+    // Language switching
+    Route::post('language/switch', [LanguageController::class, 'switch'])->name('language.switch');
 });
 
 require __DIR__ . '/auth.php';

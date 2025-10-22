@@ -64,7 +64,7 @@
                         <input
                             type="text"
                             v-model="form.keyword"
-                            placeholder="Search product..."
+                            :placeholder="$t('general.search_product')"
                             class="border-0 px-3 py-2 h-12 border border-solid border-blueGray-500 placeholder-blueGray-300 text-blueGray-600 bg-white rounded text-base leading-snug shadow-none outline-none focus:outline-none w-full font-normal"
                         />
                     </div>
@@ -75,79 +75,79 @@
                 <!-- Navigation -->
                 <ul class="md:flex-col md:min-w-full flex flex-col list-none">
                     <SidebarItem
-                        name="Dashboard"
+                        :name="$t('general.dashboard')"
                         routeName="dashboard"
                         icon="fas fa-tv"
                     />
 
                     <SidebarItem
-                        name="POS"
+                        :name="$t('general.pos')"
                         routeName="carts.index"
                         icon="fas fa-shopping-cart"
                     />
 
                     <SidebarItem
-                        name="Orders"
+                        :name="$t('general.orders')"
                         routeName="orders.index"
                         icon="fas fa-database"
                     />
 
                     <SidebarItem
-                        name="Transactions"
+                        :name="$t('general.transactions')"
                         routeName="transactions.index"
                         icon="fas fa-dollar-sign"
                     />
 
                     <SidebarItem
-                        name="Categories"
+                        :name="$t('general.categories')"
                         routeName="categories.index"
                         icon="fas fa-list"
                     />
 
                     <SidebarItem
-                        name="Unit Types"
+                        :name="$t('general.unit_types')"
                         routeName="unit-types.index"
                         icon="fa fa-balance-scale"
                     />
 
                     <SidebarItem
-                        name="Suppliers"
+                        :name="$t('general.suppliers')"
                         routeName="suppliers.index"
                         icon="fas fa-users-cog"
                     />
 
                     <SidebarItem
-                        name="Products"
+                        :name="$t('general.products')"
                         routeName="products.index"
                         icon="fas fa-shopping-bag"
                     />
 
                     <SidebarItem
-                        name="Customer"
+                        :name="$t('general.customers')"
                         routeName="customers.index"
                         icon="fas fa-users"
                     />
 
                     <SidebarItem
-                        name="Employee"
+                        :name="$t('general.employees')"
                         routeName="employees.index"
                         icon="fas fa-house-user"
                     />
 
                     <SidebarItem
-                        name="Salary"
+                        :name="$t('general.salaries')"
                         routeName="salaries.index"
                         icon="fas fa-money-bill"
                     />
 
                     <SidebarItem
-                        name="Expenses"
+                        :name="$t('general.expenses')"
                         routeName="expenses.index"
                         icon="fas fa-book"
                     />
 
                     <SidebarItem
-                        name="Settings"
+                        :name="$t('general.settings')"
                         routeName="profile.edit"
                         icon="fas fa-tools"
                     />
